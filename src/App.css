@@ -1,0 +1,6 @@
+#main-container{
+  height: 90%;
+  width: 90%;
+  background-color: aqua;
+  z-index: 1;
+}
